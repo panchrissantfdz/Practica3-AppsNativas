@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.ssandro.exploradorarchivos">
+
+    <!-- Permisos necesarios -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ExploradorArchivos"
+        tools:targetApi="31">
+
+        <!-- 1. LAUNCHER ACTIVITY (Nueva pantalla de inicio y gestión de permisos/temas) -->
+        <activity
+            android:name="com.ssandro.exploradorarchivos.LauncherActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ExploradorArchivos">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. MAIN ACTIVITY (Ahora es solo el explorador de archivos, accesible desde LauncherActivity) -->
+        <activity
+            android:name="com.ssandro.exploradorarchivos.MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:parentActivityName="com.ssandro.exploradorarchivos.LauncherActivity"
+            android:theme="@style/Theme.ExploradorArchivos" />
+
+        <!-- 3. FILE VIEWER ACTIVITY (Se mantiene igual) -->
+        <activity
+            android:name="com.ssandro.exploradorarchivos.FileViewerActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

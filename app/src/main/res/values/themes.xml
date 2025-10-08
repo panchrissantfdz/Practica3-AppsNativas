@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base -->
+    <style name="Theme.ExploradorArchivos" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+
+    <!-- Tema Guinda -->
+    <style name="Theme.FileExplorer.Guinda" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/guinda_primary</item>
+        <item name="colorPrimaryDark">@color/guinda_primary_dark</item>
+        <item name="colorAccent">@color/guinda_accent</item>
+        <!-- Los siguientes atributos personalizan los íconos y otros elementos -->
+        <item name="folderIconTint">@color/guinda_primary</item>
+        <item name="fileIconTint">@color/guinda_primary</item>
+    </style>
+
+    <!-- Tema Azul -->
+    <style name="Theme.FileExplorer.Azul" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/azul_primary</item>
+        <item name="colorPrimaryDark">@color/azul_primary_dark</item>
+        <item name="colorAccent">@color/azul_accent</item>
+        <!-- Los siguientes atributos personalizan los íconos y otros elementos -->
+        <item name="folderIconTint">@color/azul_primary</item>
+        <item name="fileIconTint">@color/azul_primary</item>
+    </style>
+
+</resources>
